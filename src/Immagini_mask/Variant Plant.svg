@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:d="http://www.mathworks.com/blockgraphics" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="svg" width="400" height="240" d:options="PreserveAspect:On;ScalingOnResizeMax:2.0;Rotate:Off;Resize:FitToBlock;">
+	<defs>
+		<style>
+			.font-size-xs {
+				font-size: 17px; stroke-width: 0.44px;
+			}
+					</style>
+	</defs>
+	<g id="part" title="part_0" ie-ports="left:simulink*simulink,top:,right:simulink*simulink*simulink,bottom:">
+		<text id="text" class="text font-size-xs" x="10" y="50.4">
+			<tspan dx="0" dy="15.2" x="10" style="font-weight:bold;">Disturbance</tspan>
+		</text>
+		<text id="text_95" class="text font-size-xs" x="10" y="170.4">
+			<tspan dx="0" dy="15.2" x="10" style="font-weight:bold;white-space: pre;">Control variable</tspan>
+		</text>
+		<text id="text_98" class="text font-size-xs" x="352.2" y="194.4">
+			<tspan dx="0" dy="15.2" x="352.2" style="font-weight:bold;">State</tspan>
+		</text>
+		<text id="text_99" class="text font-size-xs" x="340" y="110.4">
+			<tspan dx="0" dy="15.2" x="340" style="font-weight:bold;">Output</tspan>
+		</text>
+		<text id="text_100" class="text font-size-xs" x="357" y="26.4">
+			<tspan dx="0" dy="15.2" x="357" style="font-weight:bold;">Bus</tspan>
+		</text>
+		<image id="image" class="image" x="155" y="69.6" width="124" height="100.8" preserveAspectRatio="none" xlink:href="/toolbox/simulink/IconEditor/web/html/release/IconEditor/images/cursors/ImageTool.svg"/>
+	</g>
+</svg>
